@@ -7,7 +7,7 @@ const localizedStringSchema = z.object({
 
 const linkSchema = z.object({
   text: z.string().trim().min(1, "Link text is required"),
-  link: z.string().trim().url("Must be a valid URL"),
+  link: z.url("Must be a valid URL"),
 });
 
 export const projectSchema = z.object({
